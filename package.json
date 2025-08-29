@@ -1,0 +1,20 @@
+{
+  "name": "vit-bfhl-node",
+  "version": "1.0.0",
+  "description": "VIT BFHL REST API task - Node.js + Express, ready for Vercel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "express": "^4.19.2",
+    "g": "^2.0.1",
+    "vercel": "^46.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
